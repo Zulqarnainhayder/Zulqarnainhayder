@@ -40,6 +40,7 @@ Full-stack software engineer with 6+ years building production web apps in React
 
 | Project | What I did | Stack |
 |:--|:--|:--|
+| **[Partech Drive-Thru portal](https://portal.dev.drivethru.partech.com/auth/login)** at Intagleo Systems (2021 – 2024) | Web portal for Partech's drive-thru platform (link is the dev environment sign-in page) | React · TypeScript |
 | **[Shufti Pro](https://shuftipro.com): KYC/AML verification portal** at Programmers Force (2019 – 2021) | Contributed to the KYC/AML verification portal of Shufti Pro, the company's identity verification and AML compliance product | ![Vue](https://img.shields.io/badge/-Vue.js-42b883?style=flat-square&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ## More AI and ML projects
