@@ -36,11 +36,11 @@ Full-stack software engineer with 6+ years building production web apps in React
 | **AI training and evaluation** at Mercor (2026 – present) | Gold tier, top 4% of Software Engineering experts. Project Dawn: author and review software-engineering solutions with narrated screen-recording walkthroughs used to train and benchmark coding models. Project Shenandoah: evaluate and rank model responses, producing preference and comparison labels for RLHF | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) RLHF · Code review |
 | **Image classification model** at Calvergy (Oct – Dec 2025) | Built a self-made, labelled image dataset, trained a CNN, then evaluated and tuned it on precision, recall and F1. Served the model through a Flask API | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-3f3f46?style=flat-square&logo=flask&logoColor=white) |
 
-## Client projects
+## Company products
 
 | Project | What I did | Stack |
 |:--|:--|:--|
-| **[Shufti Pro](https://shuftipro.com): KYC/AML verification portal** at Programmers Force (2019 – 2021) | Contributed to the web portal of Shufti Pro, an identity verification, KYC and AML compliance platform | ![Vue](https://img.shields.io/badge/-Vue.js-42b883?style=flat-square&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **[Shufti Pro](https://shuftipro.com): KYC/AML verification portal** at Programmers Force (2019 – 2021) | Contributed to the KYC/AML verification portal of Shufti Pro, the company's identity verification and AML compliance product | ![Vue](https://img.shields.io/badge/-Vue.js-42b883?style=flat-square&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ## More AI and ML projects
 
