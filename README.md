@@ -11,7 +11,6 @@ Building production web apps, RAG applications and ML models. Ilmenau, Germany.
 <p>
   <a href="mailto:zhayder816@gmail.com"><img src="https://img.shields.io/badge/Email-zhayder816%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/zulqarnainhayder5/"><img src="https://img.shields.io/badge/LinkedIn-zulqarnainhayder5-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://citewise-rouge.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-CiteWise-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="CiteWise live demo"/></a>
 </p>
 
 </div>
@@ -24,24 +23,11 @@ Full-stack software engineer with 6+ years building production web apps in React
 
 - **AI training and evaluation:** code generation, code review and response ranking for several AI research programs, including preference labels for RLHF.
 - **Data and ML:** CNNs for computer vision, time-series forecasting with ARIMA and LSTM, TensorFlow/Keras, scikit-learn, served through Flask and FastAPI.
-- **AI apps:** retrieval-augmented generation with LangChain, LangGraph and pgvector, with citations and an accuracy evaluation.
+- **AI apps:** RAG applications with LangChain, LangGraph and pgvector.
 - **Web:** React, Vue 3, Next.js and TypeScript on the front end, Django, FastAPI, Node.js and PostgreSQL behind it.
 - **Delivery:** I own work end to end: Docker, Nginx, Hetzner and AWS, CI/CD on GitHub Actions and GitLab CI, and automated tests.
 
 ---
-
-## Featured AI project
-
-### [CiteWise](https://github.com/Zulqarnainhayder/citewise): chat with your documents, every answer cites its page
-
-Upload PDFs, ask in English or German, and open the exact page behind every answer with the passage highlighted. It says "I couldn't find that in your documents" instead of guessing.
-
-| | |
-|:--|:--|
-| **Pipeline** | PDF text and OCR, page-aware chunking, Gemini embeddings, hybrid keyword and vector search with reranking, a LangGraph question-answering workflow with streamed answers |
-| **Stack** | Next.js, TypeScript, Supabase (Postgres, pgvector, Auth, Storage), LangChain.js, LangGraph.js, Gemini |
-| **Quality** | Row-level security on every table, per-user usage limits, unit and browser tests, CI, and a 49-question accuracy evaluation (on short fictional documents, so it shows the pipeline works, not how it does on messy real ones) |
-| **Links** | [Live demo](https://citewise-rouge.vercel.app) · [Source](https://github.com/Zulqarnainhayder/citewise) |
 
 ## Professional AI work
 
@@ -49,6 +35,12 @@ Upload PDFs, ask in English or German, and open the exact page behind every answ
 |:--|:--|:--|
 | **AI training and evaluation** at Mercor (2026 – present) | Gold tier, top 4% of Software Engineering experts. Project Dawn: author and review software-engineering solutions with narrated screen-recording walkthroughs used to train and benchmark coding models. Project Shenandoah: evaluate and rank model responses, producing preference and comparison labels for RLHF | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) RLHF · Code review |
 | **Image classification model** at Calvergy (Oct – Dec 2025) | Built a self-made, labelled image dataset, trained a CNN, then evaluated and tuned it on precision, recall and F1. Served the model through a Flask API | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-3f3f46?style=flat-square&logo=flask&logoColor=white) |
+
+## Client projects
+
+| Project | What I did | Stack |
+|:--|:--|:--|
+| **[Shufti Pro](https://shuftipro.com): KYC/AML verification portal** at Programmers Force (2019 – 2021) | Contributed to the web portal of Shufti Pro, an identity verification, KYC and AML compliance platform | ![Vue](https://img.shields.io/badge/-Vue.js-42b883?style=flat-square&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ## More AI and ML projects
 
