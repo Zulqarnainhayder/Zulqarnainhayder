@@ -21,7 +21,7 @@ Building production web apps, RAG applications and ML models. Ilmenau, Germany.
 
 Full-stack software engineer with 6+ years building production web apps in React, Vue 3, TypeScript, Django, Node.js and PostgreSQL, plus recent AI work: RAG applications, model training and evaluation. Currently doing an M.Sc. in Computer and Systems Engineering (research track) at **TU Ilmenau**, and a **Gold-tier contributor on Mercor** (top 4% in Software Engineering).
 
-- **AI training and evaluation:** code generation, code review and response ranking for several AI research programs, including preference labels for RLHF.
+- **AI training and evaluation:** software-engineering code generation, code review and model response evaluation.
 - **Data and ML:** CNNs for computer vision, time-series forecasting with ARIMA and LSTM, TensorFlow/Keras, scikit-learn, served through Flask and FastAPI.
 - **AI apps:** RAG applications with LangChain, LangGraph and pgvector.
 - **Web:** React, Vue 3, Next.js and TypeScript on the front end, Django, FastAPI, Node.js and PostgreSQL behind it.
@@ -33,7 +33,7 @@ Full-stack software engineer with 6+ years building production web apps in React
 
 | Project | What I did | Stack |
 |:--|:--|:--|
-| **AI training and evaluation** at Mercor (2026 – present) | Gold tier, top 4% of Software Engineering experts. Project Dawn: author and review software-engineering solutions with narrated screen-recording walkthroughs used to train and benchmark coding models. Project Shenandoah: evaluate and rank model responses, producing preference and comparison labels for RLHF | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) RLHF · Code review |
+| **AI training and evaluation** at Mercor (2026 – present) | Gold tier, top 4% of Software Engineering experts. Write and review software-engineering solutions, and evaluate and rank AI model responses | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) Code review · Model evaluation |
 | **Image classification model** at Calvergy (Oct – Dec 2025) | Built a self-made, labelled image dataset, trained a CNN, then evaluated and tuned it on precision, recall and F1. Served the model through a Flask API | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-3f3f46?style=flat-square&logo=flask&logoColor=white) |
 
 ## Company products
@@ -56,7 +56,7 @@ Full-stack software engineer with 6+ years building production web apps in React
 
 | Role | Where | When | Highlights |
 |:--|:--|:--|:--|
-| **AI Training & Evaluation Specialist** | Mercor, Remote (freelance) | 2026 – present | Software-engineering code generation, review and evaluation across several AI research programs (Dawn, Shenandoah, Vault, Draco, Recount, Pacific). Gold tier: top 4% of Software Engineering experts, top 6% of all paid experts. |
+| **AI Training & Evaluation Specialist** | Mercor, Remote (freelance) | 2026 – present | Software-engineering code generation, review and AI model response evaluation. Gold tier: top 4% of Software Engineering experts, top 6% of all paid experts. |
 | **Software Engineering Intern** | Calvergy, Aachen | Oct 2025 – Dec 2025 | Built and deployed a full-stack energy-optimisation platform (React, TypeScript, Vite, Django REST, PostgreSQL, Supabase). Hardened Hetzner infrastructure with Docker, Nginx, HTTPS/TLS and firewall rules. CI/CD on GitHub Actions. Trained and evaluated a CNN (TensorFlow/Keras) and served it via Flask. |
 | **Web Developer** (freelance) | Innovationsmarketing Engelhardt & Wetzel, Ilmenau | 2025 | Custom WordPress functions and templates for client web projects, plus technical project management. |
 | **Senior Software Engineer** | EVOTIK, Dubai (remote) | Feb 2024 – Jan 2025 | Vue 3, TypeScript and Quasar apps. Full-stack work with Django and Node.js/Express over MySQL, PostgreSQL and MongoDB. Selenium automation, CI/CD, mentored junior developers. |
